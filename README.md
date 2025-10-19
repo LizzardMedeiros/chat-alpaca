@@ -1,26 +1,73 @@
-# CHAT ALPACA
+# Welcome to your Lovable project
 
-*Chat Alpaca* é uma interface web para interagir com o Alpaca como se fosse o chatgpt
+## Project info
 
-#### 1 **Dependencias**
+**URL**: https://lovable.dev/projects/f599f4f7-45bc-4851-b6ae-174bfafd0805
 
-- npm >= 8.5.5
-- Nodejs >= v16.15.0
+## How can I edit this code?
 
-#### 2 **Instalação**
+There are several ways of editing your application.
 
-- `npm run install`
+**Use Lovable**
 
-#### 3 **Iniciação**
+Simply visit the [Lovable Project](https://lovable.dev/projects/f599f4f7-45bc-4851-b6ae-174bfafd0805) and start prompting.
 
-- Crie o seu `.env` com base no `.env.example`
-- Baixe o [Modelo 7b](https://huggingface.co/Sosaka/Alpaca-native-4bit-ggml/blob/main/ggml-alpaca-7b-q4.bin)
-- Coloque-o dentro da pasta raiz do projeto
-- rode o comando `npm run start`
-- acesse o [Localhost na porta 3000](http://localhost:3000)
+Changes made via Lovable will be committed automatically to this repo.
 
-##### 4 **Créditos**
+**Use your preferred IDE**
 
-- [antimatter15 - alcapa.cpp](https://github.com/antimatter15/alpaca.cpp)
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
-This combines [Facebook's LLaMA](https://github.com/facebookresearch/llama), [Stanford Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html), [alpaca-lora](https://github.com/tloen/alpaca-lora) and [corresponding weights](https://huggingface.co/tloen/alpaca-lora-7b/tree/main) by Eric Wang (which uses [Jason Phang's implementation of LLaMA](https://github.com/huggingface/transformers/pull/21955) on top of Hugging Face Transformers), and [llama.cpp](https://github.com/ggerganov/llama.cpp) by Georgi Gerganov. The chat implementation is based on Matvey Soloviev's [Interactive Mode](https://github.com/ggerganov/llama.cpp/pull/61) for llama.cpp. Inspired by [Simon Willison's](https://til.simonwillison.net/llms/llama-7b-m2) getting started guide for LLaMA. [Andy Matuschak](https://twitter.com/andy_matuschak/status/1636769182066053120)'s thread on adapting this to 13B, using fine tuning weights by [Sam Witteveen](https://huggingface.co/samwit/alpaca13B-lora).
+The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+
+Follow these steps:
+
+```sh
+# Step 1: Clone the repository using the project's Git URL.
+git clone <YOUR_GIT_URL>
+
+# Step 2: Navigate to the project directory.
+cd <YOUR_PROJECT_NAME>
+
+# Step 3: Install the necessary dependencies.
+npm i
+
+# Step 4: Start the development server with auto-reloading and an instant preview.
+npm run dev
+```
+
+**Edit a file directly in GitHub**
+
+- Navigate to the desired file(s).
+- Click the "Edit" button (pencil icon) at the top right of the file view.
+- Make your changes and commit the changes.
+
+**Use GitHub Codespaces**
+
+- Navigate to the main page of your repository.
+- Click on the "Code" button (green button) near the top right.
+- Select the "Codespaces" tab.
+- Click on "New codespace" to launch a new Codespace environment.
+- Edit files directly within the Codespace and commit and push your changes once you're done.
+
+## What technologies are used for this project?
+
+This project is built with:
+
+- Vite
+- TypeScript
+- React
+- shadcn-ui
+- Tailwind CSS
+
+## How can I deploy this project?
+
+Simply open [Lovable](https://lovable.dev/projects/f599f4f7-45bc-4851-b6ae-174bfafd0805) and click on Share -> Publish.
+
+## Can I connect a custom domain to my Lovable project?
+
+Yes, you can!
+
+To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+
+Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
